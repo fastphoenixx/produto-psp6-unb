@@ -1,0 +1,78 @@
+\subsection{Otimização da Concepção}
+
+A C2-O mantém os princípios, os seis módulos e as oito interfaces da C2. A otimização trata cinco pontos registrados na seleção. Eles são custo por ciclo, massa e ocupação, limpeza dos telescópios, estabilidade em apoio e instalação dos bogies. O procedimento combina seleção de materiais, estimativas analíticas, projeto para o ciclo de vida (DfX) e planejamento dos ensaios. A preparação da produção entra como plano condicionado à comprovação da concepção \citep{equipeotimizacao2026,rozenfeld2006,aulasotimizacao}.
+
+\subsubsection{Seleção de materiais}
+
+Os filtros partem do serviço de cada componente: resistência a impacto e visibilidade para o painel, massa e compressão para a estrutura, resistência à perfuração para o coletor e intemperismo e repetibilidade para o amortecimento. As propriedades comparadas no estudo são valores de triagem. Ficha do grau adquirido, comportamento da junta soldada e ensaio do componente sustentam a especificação final.
+
+\begin{table}[H]
+\caption{Materiais e critérios de seleção da C2-O}
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{L{2.8cm}L{4.0cm}Y}
+\toprule\textbf{Componente}&\textbf{Material e processo previstos}&\textbf{Critério e condição de revisão}\\\midrule
+Base, pórticos e berço&Alumínio 6061-T6 em perfis e chapas, cortado, furado e soldado&A estimativa comparável com painéis de 3\,mm é de 22,7\,kg em alumínio e 36,2\,kg em aço A36. Verificar juntas, condição metalúrgica e rigidez dos telescópios.\\
+Painéis, porta e tampo&PC de 2\,mm com proteção UV e revestimento antirrisco, cortado em CNC&PC é o candidato que supera o filtro de 100\,J/m de Izod entalhado frente a PMMA e PETG nas fichas usadas. P2 decide a espessura de 2 ou 3\,mm pela contenção e visibilidade.\\
+Cuba, forro e sapatas de contato&PP copolímero termoformado na cuba, manta no forro e injeção ou usinagem nas peças de apoio&Menor densidade e maior limite inferior de impacto na triagem com PEAD. Verificar perfuração, desgaste e destinação do forro.\\
+Células, isoladores e vedante&EPDM, itens de catálogo&Desempenho esperado em intempéries e compressão repetida. P3 define a dureza das células e repete a medição após troca.\\
+Rodas dos bogies&TPU em garfo de aço zincado, de catálogo&Selecionado para alterar o inventário de fim de vida. Confirmar a separação real, a cadeia regional e a força de partida.\\
+\bottomrule\end{tabularx}
+\fonte{Seleção preliminar da equipe e fichas identificadas em \citet{equipeotimizacao2026}.}
+\end{table}
+
+\subsubsection{Alterações de DfX e ergonomia}
+
+Cada alteração vincula a fraqueza técnica a um requisito e a uma verificação. Para montagem (DFA), a extensão conjunta e a trava automática dos pórticos retiram operações, o engate assimétrico orienta o freio para fora e a cuba recebe o forro pré-encaixado. A sequência estimada cai de seis etapas e 19 operações para cinco etapas e nove operações. Para manufatura (DFM), o projeto padroniza perfis e uniões, usa encaixe dos painéis e funde três funções na tampa-cone. Para serviço (DFS), inverte a junta telescópica e permite drenagem. Para reciclagem (DFR), adota desmontagem por famílias de materiais, marcação dos polímeros e rodas de TPU. As tolerâncias críticas se concentram na indexação, nas folgas telescópicas e na junta de contenção \citep{equipeotimizacao2026,aulasotimizacao}.
+
+\input{quadros/alteracoes-c2o}
+
+A pega prevê cavas com bordas arredondadas e espaço para luva. O engate assimétrico orienta a instalação dos bogies, o testemunho indica o estado dos fechos (E17) e a plaqueta mantém a identidade da unidade (RP21). Para RP16, a face externa deve apresentar o modelo, o lado correto e a advertência de manuseio por texto e pictograma contrastantes, legíveis a pelo menos 5\,m em condições representativas. A C2-O prevê alumínio natural, painéis incolores e faixas amarelas e pretas nas zonas de abertura e apoio. O conjunto carregado é destinado a movimentação mecânica sobre palete ou rolamento sobre os bogies. A massa do conjunto vazio compõe a avaliação de manuseio junto com pega, alcance, frequência e postura \citep{equipeprincipioscorr2026,equipeconcepcao2026,equipeotimizacao2026}.
+
+\subsubsection{Verificação analítica e compatibilidade com o mix}
+
+A entrega estima as massas dos módulos M1 a M6 em 5,8, 2,0, 1,3, 5,5, 2,0 e 4,0\,kg. A soma resulta em 20,6\,kg com bogies, 16,6\,kg sem bogies e 54,6\,kg com a carga de referência de 34\,kg. A hipótese usa base tubular de 40\,$\times$\,40\,$\times$\,2\,mm, pórticos 30\,$\times$\,30 e 25\,$\times$\,25\,mm com parede de 2\,mm, painel com área efetiva de 1,75\,m$^2$ e cuba de 560\,$\times$\,460\,$\times$\,100\,mm. O caso de 34\,kg permite reproduzir o cálculo da entrega. A verificação do mix mantém os extremos dimensionais e de massa do Projeto Informacional, inclusive o caso de referência de 40\,kg de louça.
+
+\begin{table}[H]
+\caption{Resultados analíticos e condições de aceitação da C2-O}
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{L{1.4cm}YY}
+\toprule\textbf{RP}&\textbf{Resultado calculado ou descrito}&\textbf{Verificação pendente}\\\midrule
+RP3&26,8 a 53,6\,N de resistência ao rolamento, usando 5\% a 10\% do peso de 54,6\,kg.&Medir separadamente a partida, até 150\,N, no piso real e no percurso definido.\\
+RP7 / RP8&Quatro bases de 600\,$\times$\,500\,mm preenchem geometricamente o PBR, sem folga. O extremo de 640\,mm no eixo A ultrapassa a dimensão externa proposta.&Compatibilizar berço, folgas, saliências e veículo por SKU. Comparar três posições (81,6\% no caso anterior) com o alvo de 90\%.\\
+RP9&Com centro de massa a 338\,mm, $\arctan[b/(2h)]$ dá 36,5° no lado de 500\,mm e 46,0° com A4 e 700\,mm. No eixo de 600\,mm o cálculo dá 41,6°. A 500\,mm sobre bogies, o resultado é 28,5°.&Testar os dois eixos, folgas, travas e a carga mais desfavorável. A meta de 40° aplica-se ao conjunto carregado apoiado.\\
+RP11&7,5\,kN distribuídos por quatro pórticos dão 1,875\,kN por coluna. Euler fornece 6,58\,kN com $K=2$, $L=650$\,mm e $I=16\,345$\,mm$^4$, razão de 3,51 no modelo.&Confirmar carga excêntrica, juntas, folgas e caminho resistente. Usar configuração física representativa para confirmar compressão.\\
+RP14&600\,$\times$\,500\,$\times$\,650\,mm dão 0,195\,m$^3$ de envelope estendido, acima de 0,090\,m$^3$ para cuba e de 0,160\,m$^3$ para bacia.&Medir envelope carregado por família e redesenhar a geometria se necessário. Medir volume recolhido para avaliar retorno.\\
+RP19&$(20{,}6-0{,}84)/20{,}6=95{,}9\%$ sem forro. A entrega estima 94,5\% se o forro usado for incluído como rejeito, abaixo de 95\%.&Confirmar a massa e a destinação do forro, separabilidade e cadeia regional. A porcentagem expressa uma hipótese de projeto.\\
+RP20 / RP22&Quatro módulos candidatos à reposição. A preparação da C2-O tem cinco etapas e nove operações previstas.&Demonstrar troca isolada com a base instalada, inclusive remoção da cuba M5, e contar etapas e operações em montagem.\\
+\bottomrule\end{tabularx}
+\fonte{Cálculos sobre as hipóteses de \citet{equipeotimizacao2026}, comparados às especificações-meta da planilha.}
+\end{table}
+
+O esquema da Figura~\ref{fig:c2o-estabilidade} mostra a mudança da largura de apoio no eixo estreito. A medida considera o conjunto carregado e apoiado, com sapatas estendidas após posicionamento. No palete, o arranjo corresponde à projeção com as sapatas recolhidas.
+
+\begin{figure}[H]
+\caption{Apoio da C2-O no eixo estreito e efeito estimado da extensão A4}
+\label{fig:c2o-estabilidade}\centering
+\input{figuras/estabilidade-c2o}
+\fonte{Elaboração da equipe a partir das hipóteses de \citet{equipeotimizacao2026}. Esquema sem escala.}
+\end{figure}
+
+\subsubsection{Protótipos, testes e prontidão}
+
+O plano combina maquete geométrica, protótipos físicos focalizados e modelo analítico. Usa a modularidade para testar cartuchos, barreira e rolamento em separado e prevê a montagem representativa para verificar interações entre os módulos. A prova de conceito de TRL 3 exige evidência analítica e experimental das funções críticas \citep{aulasotimizacao,mankins1995}. As entregas documentam a formulação da C2-O e cálculos preliminares, correspondentes a TRL 2.
+
+\input{quadros/prototipos-c2o}
+
+P2 verifica a seleção da C2 frente à contingência C3 e a espessura da chapa. Se a chapa de 2\,mm trincar ou perder contenção, a de 3\,mm retorna à avaliação, com aumento estimado de 2,1\,kg. P3 mede o pico transmitido e a repetibilidade do cartucho. A equipe registrou como recursos pendentes o instrumento de aceleração e a louça descartada para quebra controlada. O Laboratório Aberto de Brasília foi indicado como apoio previsto.
+
+\subsubsection{Preparação da produção e recondicionamento}
+
+A lista preliminar dos Anexos reúne 26 itens, dos quais 15 fabricados, dez de catálogo e um consumível. O total informado de 69 unidades de fornecimento inclui um conjunto de perfis e exclui o forro por ciclo. O plano distribui a fabricação entre serralheria de alumínio, corte CNC, termoformação, usinagem piloto das peças poliméricas, compras de catálogo e montagem final com identificação. A injeção depende de volume e ferramental. O lote piloto de cinco unidades é proposto para a rota estudada, após as verificações críticas, e fornece base exploratória para revisar tolerâncias, custo e vida em serviço.
+
+\input{quadros/controle-c2o}
+
+A análise do sistema de medição precede a estimativa de capacidade. A entrega considera a repetibilidade e reprodutibilidade inferiores a 10\% aceitáveis, entre 10\% e 30\% dependentes da aplicação e acima de 30\% sujeitas à melhoria da medição. Para as três características dimensionais, propõe $C_{pk}\geq1{,}33$, definido como o menor dos índices $(LSE-\mu)/(3\sigma)$ e $(\mu-LIE)/(3\sigma)$. O cálculo exige valores medidos, limites dimensionais e processo estável. O gabarito passa/não passa serve à aceitação por atributo. As cinco unidades podem fornecer 40 pontos de indexação e 20 pórticos para investigar a dispersão preliminar, com pontos agrupados por unidade. A homologação exige amostra e plano de avaliação adequados ao processo \citep{aulasotimizacao,equipeotimizacao2026}.
+
+No retorno, o operador remove o forro, encaminha os resíduos conforme as condições locais, limpa telescópios e drenos, inspeciona painel e cartucho, registra o ciclo pelo serial e reinstala o consumível. A estimativa econômica da etapa aplica aquisição dividida pela vida, mais forro e recondicionamento. Para verificar RP23, acrescentam-se demais custos atribuíveis do dispositivo, como retorno e manutenção. A comparação com a operação atual inclui as parcelas de preparo, embalagem de origem atribuível e avaria residual. Os R\$\,27,40 são o resultado do cenário de 2\% de avaria, e os R\$\,15/ciclo são teto provisório do dispositivo. Em 20, 30 e 40 ciclos, R\$\,300 geram respectivamente R\$\,15,00, R\$\,10,00 e R\$\,7,50 de amortização por ciclo. A vida efetiva, o frete de retorno e as cotações dos itens e serviços estão em aberto.
+
+O planejamento de conformidade parte das referências do Pré-Desenvolvimento para uso, movimentação, sinalização, palete e resíduos. O retorno de unidades e a destinação de juntas, rodas, plásticos e forro devem ser verificados com a cadeia local. A busca de anterioridade deve ser atualizada com a configuração C2-O antes de decidir sobre eventual proteção da propriedade industrial.

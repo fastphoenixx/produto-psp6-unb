@@ -2,11 +2,11 @@
 
 Repositório acadêmico da Equipe 2 nas disciplinas Engenharia de Produto e Projeto de Sistemas de Produção 6 da Universidade de Brasília.
 
-## Estado atual — fontes conferidas em 23/11/2026
+## Estado atual — projeto conceitual até a C2-O
 
 O projeto desenvolve um dispositivo retornável para proteger louças sanitárias no transporte, descarga e movimentação até a instalação. A estrutura funcional selecionada é M1: proteção direta da peça após preparo no distribuidor, com 21 funções elementares e sete complementares.
 
-As entregas posteriores geraram 112 princípios, trataram dez casos TRIZ, definiram seis módulos e oito interfaces e selecionaram a concepção **C2: quadro rígido telescópico, painéis transparentes e rolamento removível**. A C3 permanece como contingência. Os documentos declaram TRL 2 e cinco protótipos planejados, sem ensaios concluídos até essa entrega.
+As entregas posteriores geraram 112 princípios, trataram dez casos TRIZ, definiram seis módulos e oito interfaces e selecionaram a concepção **C2: quadro rígido telescópico, painéis transparentes e rolamento removível**. A otimização desenvolveu a **C2-O**, com oito alterações DfX e 26 itens na lista preliminar. A C3 permanece como contingência até as verificações de inspeção e retenção. A C2-O está em TRL 2, com cinco protótipos planejados.
 
 **Comece pelo [acervo atual da equipe](Eng%20Produto/Entregas/acervo-equipe/README.md)**: reúne as entregas encontradas no Teams, incluindo os princípios corrigidos, os módulos e a concepção, além dos editáveis do Drive. O manifesto registra os originais e as datas reais de envio; rótulos de nomes não foram tratados como prova de data.
 
@@ -14,8 +14,8 @@ As entregas posteriores geraram 112 princípios, trataram dez casos TRIZ, defini
 
 - [Acervo atual da equipe](Eng%20Produto/Entregas/acervo-equipe/README.md): referências por etapa, originais técnicos do Teams e apoio do Drive.
 - [Mapa do projeto](MAPA.md): decisões vigentes, limites e fontes.
-- [Base informacional e planilha de trabalho](Eng%20Produto/Entregas/planilha/README.md): preservada com fórmulas, figuras e histórico; as abas conceituais ainda não incorporam todas as decisões posteriores do Teams.
-- `Eng Produto/Entregas/relatorio/`: relatório LaTeX da base anterior; consultar o aviso de versão no README dessa pasta.
+- [Planilha de trabalho](Eng%20Produto/Entregas/planilha/README.md): projeto informacional, decisões conceituais e verificação da C2-O.
+- [Relatório integrado em LaTeX](Eng%20Produto/Entregas/relatorio/README.md): PDF, fontes, figuras e quadros até a C2-O.
 - [Princípios em LaTeX — versão de 07/11](Eng%20Produto/Entregas/principios-solucao/README.md): PDF, fontes e pacote portátil dessa edição, preservados sem reescrever o histórico. A revisão corrigida posterior está no acervo atual.
 - `Eng Produto/Entregas/logs-ajustes/`: registros técnicos das revisões anteriores.
 - `Eng Produto/docs/` e `02_Aulas/estudo/`: sínteses e materiais autorais publicáveis.
@@ -23,7 +23,7 @@ As entregas posteriores geraram 112 princípios, trataram dez casos TRIZ, defini
 
 ## Versões e fontes
 
-A sincronização preserva as versões: não substitui a planilha local por uma planilha antiga do Drive nem apresenta os fontes LaTeX anteriores como se gerassem as entregas mais recentes. Para a seleção física C2, a arquitetura e a correção TRIZ de RP15, prevalecem os documentos de etapa identificados no acervo. A transposição desses resultados às células da planilha e a um novo relatório LaTeX é uma revisão técnica separada.
+Os documentos de etapa no acervo registram a origem das decisões. A planilha e o relatório integrado incorporam a correção de RP15 na TRIZ, a MIM, a segunda Pugh e a otimização de 30/11. Os recortes anteriores constam no acervo e no histórico do Git.
 
 ## Privacidade e direitos autorais
 

@@ -34,10 +34,10 @@ A apresentação editável `drive/Concepção do Produto/Concepção do Produto 
 
 Por isso:
 
-1. Para a entrega atual, use os documentos de referência acima.
-2. A planilha operacional continua como base informacional e histórico de elaboração; suas abas conceituais não devem contrariar as entregas atuais por simples preferência de arquivo.
-3. A incorporação das correções TRIZ, da nova MIM e das duas rodadas da segunda Pugh às células da planilha é uma revisão técnica distinta da sincronização de arquivos. Não foi feita uma fusão automática de células nem um novo cálculo de desempenho.
-4. Os relatórios LaTeX e o pacote de princípios de 07/11 permanecem como fontes históricas/editáveis de suas respectivas versões. Não foram anunciados como fontes LaTeX das revisões posteriores.
+1. Para a entrega atual, use os documentos de referência acima e a entrega de otimização identificada como 30/11.
+2. A [planilha operacional](../planilha/README.md) incorpora a correção TRIZ, a nova MIM, as duas rodadas da segunda Pugh e a C2-O.
+3. O [relatório LaTeX integrado](../relatorio/README.md) incorpora a seleção, a revisão visual do Drive e a otimização, com as estimativas e verificações identificadas.
+4. Os relatórios com recortes até a primeira Pugh e o pacote de princípios de 07/11 preservam suas versões de entrega.
 5. Os resumos do Drive são apoio. O resumo PDF armazenado em Concepção cobre a sequência até módulos; não substitui o relatório de seleção C2.
 
 ## Organização e preservação

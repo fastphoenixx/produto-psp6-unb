@@ -1,6 +1,6 @@
 # Mapa do projeto — Produto e PSP6
 
-Atualizado a partir das entregas do Grupo 2 no Teams e dos arquivos do Drive, conferidos em 23/11/2026.
+Atualizado a partir das entregas do Grupo 2, da revisão visual do Drive e do relatório de otimização identificado como 30/11.
 
 ## O produto
 
@@ -15,24 +15,25 @@ Dispositivo retornável de proteção de louças sanitárias no trecho distribui
 5. Módulos: seis módulos e oito interfaces, com estudo das 28 funções frente a 12 diretrizes de modularização.
 6. Concepção: C2, quadro rígido telescópico com painéis transparentes e rolamento removível.
 7. Segunda Pugh: com C1 de referência, 0/+9/+4; com C2 de referência, −9/0/−4. C3 fica como contingência, especialmente dependente das verificações de inspeção e retenção.
-8. Prontidão declarada: TRL 2; cinco protótipos planejados, sem construção ou ensaios registrados até essa entrega.
+8. Otimização: C2-O mantém a arquitetura da C2 e incorpora seleção de materiais, oito alterações DfX e lista preliminar de 26 itens.
+9. Prontidão declarada: TRL 2, cinco protótipos planejados e lote piloto proposto.
 
 ## Fonte por assunto
 
 - [Acervo da equipe](Eng%20Produto/Entregas/acervo-equipe/README.md): entrega vigente por etapa, materiais do Teams e editáveis do Drive.
 - [Manifesto de origem](Eng%20Produto/Entregas/acervo-equipe/manifesto.json): nomes originais, datas, hashes e correspondências.
-- [Planilha de trabalho](Eng%20Produto/Entregas/planilha/README.md): informacional e histórico; a parte conceitual está anterior às entregas de módulos/concepção e à correção TRIZ posterior.
-- `Eng Produto/Entregas/relatorio/`: relatório LaTeX histórico, não uma consolidação automática das novas entregas.
+- [Planilha de trabalho](Eng%20Produto/Entregas/planilha/README.md): base informacional, decisões conceituais e verificação da C2-O.
+- [Relatório integrado](Eng%20Produto/Entregas/relatorio/README.md): LaTeX, PDF, figuras e quadros da consolidação até a otimização.
 - `Eng Produto/Entregas/VALIDACAO-CADEIA-PROBLEMA-QFD.md`: auditoria metodológica anterior.
 
-Não se escolhe a versão pelo nome da plataforma. A planilha antiga do Drive não substitui a base local; a seleção C2 do relatório do Teams não pode ser desconsiderada porque uma aba histórica continua com notas pendentes. Os originais são preservados e a diferença está explícita.
+O acervo identifica a origem de cada decisão. A base informacional local fornece as metas usadas para confrontar as hipóteses do relatório de 30/11.
 
 ## Limites ainda declarados nas fontes
 
 - Metas, massa, dimensões, materiais e custo da concepção não constituem desempenho demonstrado.
 - A vantagem sobre C3 depende de área visível e retenção de fragmentos; a comparação de amortecimento ainda carece de ensaio.
 - A fronteira econômica deve incluir preparo, embalagem atribuível e destinação, retorno, manutenção, consumíveis e avaria residual, sem dupla contagem.
-- A transposição da MIM nova, da segunda Pugh e da correção TRIZ às células da planilha é revisão de conteúdo, não efeito automático desta organização de arquivos.
+- O envelope estendido de 0,195 m³ excede os tetos carregados do RP14. A cobertura do mix, o arranjo de quatro posições no palete e a força de partida ainda precisam de verificação.
 
 ## Marcos do cronograma registrado
 

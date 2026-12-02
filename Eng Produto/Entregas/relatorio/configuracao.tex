@@ -9,7 +9,7 @@
 \IfFileExists{fontes/Arial.ttf}{%
   \setsansfont[Path=fontes/,UprightFont=Arial.ttf,BoldFont=Arial-Bold.ttf,ItalicFont=Arial-Italic.ttf,BoldItalicFont=Arial-BoldItalic.ttf]{Arial}%
 }{\IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{TeX Gyre Heros}}}
-\IfFileExists{fontes/lmmono10-regular.otf}{\setmonofont[Path=fontes/]{lmmono10-regular.otf}}{\setmonofont{Latin Modern Mono}}
+\IfFileExists{fontes/lmmono10-regular.otf}{\setmonofont[Path=fontes/]{lmmono10-regular.otf}}{\IfFontExistsTF{Latin Modern Mono}{\setmonofont{Latin Modern Mono}}{\IfFontExistsTF{Menlo}{\setmonofont{Menlo}}{\setmonofont{lmmono10-regular.otf}}}}
 
 \usepackage[brazil]{babel}
 \usepackage{geometry}

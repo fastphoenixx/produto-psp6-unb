@@ -1,0 +1,86 @@
+\subsection{Matriz TRIZ}
+
+A equipe partiu de dez conflitos do telhado do QFD e traduziu o efeito de cada par em parâmetros genéricos da TRIZ. A linha indica o parâmetro a melhorar e a coluna, o parâmetro cuja piora se procura evitar. Quando a matriz fica vazia, a equipe consulta a lista de princípios por analogia. Os conflitos físicos T06 e T09 são tratados por separação no tempo e no espaço, respectivamente \citep{back2008,dtoceantriz,equipeprincipioscorr2026}.
+
+\begin{table}[H]
+\caption{Contradições de projeto e soluções encaminhadas}
+\label{tab:triz-atual}\centering\footnotesize
+\begin{tabularx}{\textwidth}{L{0.8cm}L{2.1cm}L{2.8cm}Y}
+\toprule\textbf{Caso}&\textbf{Par de RP}&\textbf{Consulta ou separação}&\textbf{Solução encaminhada}\\\midrule
+T01&1 / 7&30 $\times$ 35&Separar a regulagem da célula amortecedora (PI35, PI31 e PI15 por analogia).\\
+T02&4 / 6&37 $\times$ 31&Substituir a região opaca por visor contínuo (PI2 e PI32 por analogia).\\
+T03&3 / 15&10 $\times$ 25&Remover o rolamento sem liberar os apoios da louça (PI10 e PI1 por analogia).\\
+T04&7 / 15&35 $\times$ 25&Tornar guias acessíveis para limpeza sem perder o curso (PI35, PI15 e PI3).\\
+T05&6 / 15&31 $\times$ 25&Separar forro e coletor. Abrir em etapas com o coletor instalado (PI1 e PI34 por analogia).\\
+T06&9 / 17&Tempo&Usar apoio expandido e travado sob carga. Recolher apenas após descarregar.\\
+T07&20 / 12&34 $\times$ 27&Repor cartuchos em ligações indexadas, com batentes e testemunhos (PI1 e PI10).\\
+T08&6 / 20&31 $\times$ 34, vazia&Sobrepor barreira às juntas e usar vedante removível (PI1 e PI30 por analogia).\\
+T09&9 / 20&Espaço&Separar caminho resistente e uniões dos componentes substituíveis.\\
+T10&20 / 21&34 $\times$ 24, vazia&Fixar o identificador na base permanente (PI2 e PI1 por analogia).\\
+\bottomrule\end{tabularx}
+\fonte{\citet[p.~3--7]{equipeprincipioscorr2026}.}
+\end{table}
+
+A revisão de T05 aplica a mesma tradução de RP15 usada em T03 e T04, perda de tempo (25). O cruzamento 31 $\times$ 25 indica PI1 e PI22. A aplicação seleciona PI1 e usa PI34 como analogia para reposição do forro. Resolver o conflito exige verificar juntos os requisitos de cada par, como área crítica visível e contenção com a mesma montagem da barreira e do coletor.
+
+\subsection{Matriz Morfológica}
+
+O catálogo reúne quatro princípios para cada uma das 21 funções elementares e sete complementares, totalizando 112 opções. As combinações C1, C2 e C3 percorrem as 28 funções. A revisão corrigida marca 87 opções com os casos TRIZ que orientaram sua geração ou ajuste. A planilha reproduz as marcações por opção. Na C2, por exemplo, E04.2 corresponde a células de elastômero (T01), E14.2 a bogies removíveis (T03), E08.2 a cuba rígida com forro (T05) e E09.2 a junta macho-fêmea (T02 e T08). C04.4 e E08.4 permanecem opções de reserva \citep{equipeprincipioscorr2026,planilhapsp62026}.
+
+\subsection{Coerência entre Funções e Princípios de Solução}
+
+As três combinações preservam a proteção direta da M1. O berço recebe a louça descoberta, os apoios limitam movimento e pressão de contato, o caminho resistente contorna a cerâmica e a barreira se mantém fechada durante a inspeção. O coletor acompanha a abertura. A reposição exige interfaces acessíveis, e a identificação física da unidade permanece na base. O monitoramento eletrônico pertence à alternativa funcional M3.
+
+\input{secoes/04a-mim}
+
+\subsection{Arquitetura do Produto}
+
+A base portadora funciona como barramento, com interfaces para a variante de berço e para os subconjuntos de reposição. A montagem preserva o serial da base. A separação de materiais (C07) atravessa os seis módulos e se concretiza por uniões reversíveis e identificação de material. Nesta arquitetura, M1 também é o código da base portadora. A denominação \emph{modelagem M1} refere-se à estrutura funcional inteira.
+
+\input{quadros/modulos-atuais}
+\input{quadros/interfaces-atuais}
+
+C1 usa envoltório flexível sobre bandeja, berço aberto, espuma e carrinho externo. C2 combina quadro rígido telescópico, bandeja frontal guiada, berço em V, células de elastômero, barreira transparente contínua, cuba coletora de forro substituível e bogies removíveis. C3 articula os painéis laterais, integra os rodízios e usa uma bolsa coletora contínua. As alternativas realizam as mesmas funções com configurações distintas das uniões \citep{equipemodulos2026,equipeconcepcao2026}.
+
+\subsubsection{Seleção da concepção}
+
+A segunda Pugh compara as três alternativas nos 23 requisitos dos clientes usando os pesos derivados do Mudge, com notas $+1$, $0$ e $-1$ frente à referência de cada rodada. Os requisitos de projeto informam a justificativa técnica. Na primeira rodada, C1 é a referência. C2 obtém +9 e passa a ser a referência da segunda rodada. C1 e C3 ficam abaixo de C2 nas notas ponderadas da segunda rodada \citep{equipeconcepcao2026,rozenfeld2006}.
+
+\input{quadros/pugh-concepcoes}
+
+A vantagem da C2 decorre de imobilização, movimentação, conferência fechada e retirada com coletor rígido. O amortecimento recebeu equivalência por falta de resultados comparáveis. Na rodada 2, C3 passa de $-4$ para $-1$ se igualar C2 na inspeção, e atinge +1 se também a igualar na retirada segura. Por isso, C3 permanece como contingência até a comparação de RP4 e RP6. C2 combina melhores condições de troca independente e de repetibilidade em I6. A verificação de arquitetura compara também I8 e as etapas de montagem e serviço, sem somar essas análises de novo à Pugh. A C2 realiza integralmente as sete separações físicas avaliadas (T01, T03, T05, T07, T08, T09 e T10) segundo a avaliação conceitual \citep{equipeconcepcao2026}.
+
+\subsubsection{Concepção selecionada e fluxo de uso}
+
+No distribuidor, a bandeja frontal recebe a peça e o came trava os apoios. Durante o transporte, os pórticos desviam a compressão e as células atuam no contato protegido. Na obra, o operador confere a peça pela barreira fechada e abre a porta acima da cuba instalada. No retorno, a estrutura recolhe após descarga, o forro e os cartuchos podem ser trocados e a plaqueta permanece na base.
+
+\begin{figure}[p]
+\caption{Corte conceitual da C2 com os seis módulos}
+\label{fig:c2-corte}
+\centering
+\begin{tikzpicture}
+\node[anchor=south west,inner sep=0] (corte) at (0,0)
+  {\includegraphics[width=0.65\textwidth]{figuras/concepcao-c2-corte.png}};
+\begin{scope}[x={(corte.south east)},y={(corte.north west)}]
+  \tikzset{legenda/.style={anchor=west,align=left,text width=0.29\textwidth,font=\small}}
+  \node[legenda] at (1,0.840) {\textbf{M1} Pórticos e cones};
+  \node[legenda] at (1,0.689) {\textbf{M4} Painel e junta};
+  \node[legenda] at (1,0.549) {\textbf{M3} Cartuchos de apoio};
+  \node[legenda] at (1,0.417) {\textbf{M2} Berço regulável};
+  \node[legenda] at (1,0.297) {\textbf{M5} Cuba coletora};
+  \node[legenda] at (1,0.180) {\textbf{M1} Base, serial e sapatas};
+  \node[legenda] at (1,0.075) {\textbf{M6} Bogies removíveis};
+\end{scope}
+\end{tikzpicture}
+\fonte{Adaptado de \citet[slide 12]{equipeesboco2026}. Esquema sem escala.}
+\end{figure}
+\begin{figure}[p]
+\caption{Ilustração volumétrica da concepção C2}
+\label{fig:c2-ilustracao}
+\centering
+\includegraphics[width=0.87\textwidth,height=0.66\textheight,keepaspectratio]{figuras/concepcao-c2-ilustracao.png}
+\fonte{\citet[slide 13]{equipeesboco2026}. Representação conceitual. A louça ilustrada e as folgas não definem o mix autorizado ou as dimensões da C2-O.}
+\end{figure}
+
+As Figuras~\ref{fig:c2-corte} e~\ref{fig:c2-ilustracao} mostram a lógica espacial da C2. A barreira é independente do berço e dos apoios da louça. Os pórticos transmitem a carga de empilhamento para a base, e as sapatas e os bogies distinguem os estados apoiado e em movimentação. O detalhamento desses estados e do envelope por família é objeto da otimização e da verificação.
+\clearpage

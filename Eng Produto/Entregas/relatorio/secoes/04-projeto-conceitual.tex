@@ -3,7 +3,7 @@
 
 O projeto conceitual busca meios de realizar as funções necessárias ao atendimento das especificações-meta. A passagem é de requisito para função, de função para princípio e, depois, para uma concepção verificável. A modelagem representa o que o produto deve fazer antes de fixar materiais, dimensões ou componentes \citep{back2008,rozenfeld2006}.
 
-A análise funcional compreende sete parciais, 21 elementares da M1 e sete complementares de retorno, manutenção e fim de vida. O FAST relaciona finalidade e meios, enquanto três estruturas explicitam alternativas para a proteção e a conferência. A matriz de Pugh seleciona M1, proteção direta da peça após preparo no distribuidor, com total ponderado +7. Os estudos de princípios e arquitetura exploram maneiras de realizar essa fronteira funcional \citep{equipeconceitual2026,planilhapsp62026}.
+A análise funcional compreende sete parciais, 21 elementares da M1 e sete complementares de retorno, manutenção e fim de vida. O FAST relaciona finalidade e meios. A primeira Pugh seleciona a proteção direta da peça após preparo no distribuidor (M1, saldo ponderado +7). A TRIZ e a morfológica geram as opções físicas, a MIM organiza os módulos e a segunda Pugh seleciona a C2. A otimização desenvolve a C2-O e define as verificações das funções críticas \citep{equipeconceitual2026,equipeprincipioscorr2026,equipeconcepcao2026,equipeotimizacao2026}.
 
 \subsection{Modelagem Funcional}
 
@@ -104,70 +104,9 @@ O alerta não demonstra presença ou ausência de trinca, não torna a cerâmica
 
 \input{secoes/04c-selecao-funcional}
 
-\subsection{Matriz TRIZ}
+\input{secoes/04d-principios-concepcao}
 
-Os estudos de solução exploram combinações físicas para a M1. A comparação funcional e a escolha de concepção são decisões distintas: a primeira estabelece a fronteira do produto; a segunda depende de princípios, interfaces, custo e desempenho. As configurações C1/C2/C3 e a modularização da C1 têm caráter exploratório.
-
-Os quatro conflitos fortes do QFD foram preservados: proteção--ajuste; inspeção--retenção; movimentação--recondicionamento; ajuste--recondicionamento. A tabela explora princípios por analogia funcional com definições publicadas. Não se afirma consulta comprovada a cada célula da matriz clássica 39$\times$39 \citep{dtoceantriz,childstriz}.
-
-\begin{table}[H]
-\caption{Encaminhamento dos conflitos fortes}\centering\scriptsize
-\begin{tabularx}{\textwidth}{L{1.9cm}L{4.4cm}YY}
-\toprule\textbf{Par}&\textbf{Princípios explorados}&\textbf{Aplicação proposta}&\textbf{Verificação}\\\midrule
-RP1--RP7&Segmentação, dinamicidade, qualidade local&Ajuste separado da região amortecedora&Aceleração em toda a faixa\\
-RP4--RP6&Propriedades ópticas, membranas, intermediário&Barreira transparente e interface efetiva à louça&Inspeção e contenção na retirada\\
-RP3--RP15&Segmentação, extração, qualidade local&Desgaste removível e acesso à limpeza&Força e tempo no mesmo conjunto\\
-RP7--RP15&Dinamicidade, qualidade local, extração&Ajuste acessível e poucas regiões de sujeira&Amplitude e recondicionamento\\
-\bottomrule\end{tabularx}
-\fonte{QFD e definições de \citet{dtoceantriz} e \citet{childstriz}.}
-\end{table}
-
-A aplicação da TRIZ adota analogias entre o efeito do conflito e o princípio inventivo. Segmentação e dinamicidade orientam regulagem e reposição; qualidade local concentra proteção nos contatos; propriedades ópticas e membranas orientam a relação entre acesso visual e contenção. A adequação é avaliada pelos dois requisitos em conflito, sem atribuir a um princípio o atendimento automático das metas.
-
-O critério de resolução do conflito é o atendimento simultâneo às duas metas no mesmo conjunto. Os princípios da tabela são referências de ideação; a seleção física considera geometria, interfaces e resposta do sistema.
-
-\subsection{Matriz Morfológica}
-
-A matriz morfológica organiza possibilidades de princípios e três caminhos de combinação sob proteção direta. Sua avaliação considera a cobertura das 21 elementares e das sete complementares, além das restrições transversais. Os rótulos de opção identificam princípios de solução e são distintos dos IDs das funções parciais. Uniformidade qualifica Absorver impacto e Isolar vibração; umidade qualifica Desviar compressão; vida, reciclabilidade, geometria, troca independente e custo permanecem critérios.
-
-O RP7 exige amplitude de ajuste na mesma configuração, sem troca de componentes. A reposição de partes desgastadas pertence à manutenção e não substitui a regulagem. C1/C2/C3 exploram a peça descoberta e representam três rotas de solução para o mesmo catálogo funcional. Cintas, guias e batentes exigem apoios protegidos, controle de tensão e área de contato, evitando concentração de carga na cerâmica. Visor, painel ou sistema óptico integra a barreira do novo dispositivo e deve alcançar a área crítica sem abrir o conjunto. A retirada da embalagem original no distribuidor não dispensa contenção nem comprova a área inspecionável.
-
-\begin{table}[H]
-\caption{Direções derivadas da morfológica}\centering\footnotesize
-\begin{tabularx}{\textwidth}{L{0.9cm}L{3.2cm}YY}
-\toprule\textbf{ID}&\textbf{Direção}&\textbf{Combinação proposta}&\textbf{Condição decisiva}\\\midrule
-C1&Simplicidade e manutenção&Berço, EPP, cintas sobre apoios protegidos, guias e carrinho&Contato direto, tensão, visor e preparo\\
-C2&Ajuste e estrutura&Estrutura telescópica, interface resiliente, painel transparente e rolamento removível&Contato direto, massa, limpeza e retorno\\
-C3&Mobilidade no canteiro&Painéis reguláveis com regiões transparentes, elastômeros, rodízios com freio e apoios&Contato direto, desníveis, estabilidade e volume\\
-\bottomrule\end{tabularx}
-\fonte{Combinações preliminares sob M1. OP-01 fica fora das três configurações base.}
-\end{table}
-
-EPP, PEAD, alumínio e elastômeros são alternativas de material associadas aos efeitos pretendidos. A relação entre material, geometria e ciclos determina sua adequação; a referência tecnológica é de função ou princípio, sem transferir resultados de um produto comercial para outra configuração.
-
-\subsection{Coerência entre Funções e Princípios de Solução}
-
-A fronteira M1 organiza os princípios de solução em torno do contato direto com a cerâmica, preservando inspeção e retirada segura. Sob M1, as condições decisivas são preparo e transferência seguros no distribuidor; contato direto sem dano; área crítica acessível; retenção no transporte e na abertura; ajuste na mesma configuração; força; envelope externo; vida; e custo completo. A inclusão de sinal deve ser julgada como complemento, sem alterar automaticamente a fronteira material escolhida.
-
-O critério de retenção em massa é complementado pela análise do escape de fragmentos pequenos e da segurança de abertura. Compressão e atenuação dinâmica são propriedades do conjunto: material e número de camadas, isoladamente, não determinam seus resultados.
-
-\input{secoes/04a-mim}
-
-\subsubsection{Concepção 1}
-
-A C1 busca simplicidade e reposição de desgaste. Propõe suporte polimérico, EPP, cintas e guias reguláveis na mesma configuração, com interface para carrinho. A peça entra descoberta após preparo no distribuidor; cintas e apoios precisam limitar a pressão de contato. O visor integra a barreira do próprio dispositivo, removível para manutenção. A versão base não inclui indicador. Área crítica e contenção precisam ser verificadas no mesmo conjunto.
-
-\subsubsection{Concepção 2}
-
-A C2 explora estrutura telescópica, interface resiliente em contato com a peça, fechos indexados, painel transparente na barreira e rolamento removível. Pressão nos apoios, limpeza, massa, inspeção e retorno são riscos a verificar. Registrador eletrônico fica fora da base e só pode ser estudado separadamente, com benefício, energia, memória, leitura e calibração definidos.
-
-\subsubsection{Concepção 3}
-
-A C3 explora rodízios com freio, apoios de descanso, painéis reguláveis com regiões transparentes e barreira fechada em torno da peça descoberta. Contato com a cerâmica, área crítica, escadas, desníveis e estabilidade com rodas precisam de avaliação. Indicador comercial fica fora da base e pode ser estudado como complemento calibrado.
-
-\subsubsection{Critérios para a Escolha da Concepção}
-
-M1 é a modelagem funcional selecionada. C1/C2/C3 representam configurações físicas dentro dessa fronteira, sem preferência quantitativa concluída entre elas. A referência comparativa da segunda Pugh é C1. A escolha de concepção considera a mesma carga, percurso, área crítica, retenção, força e fronteira de custo, com distinção entre cálculo, estimativa e ensaio. O conjunto de requisitos permanece aplicável às três configurações.
+\input{secoes/04e-otimizacao}
 
 \subsection{Análise Técnica}
 
@@ -177,11 +116,11 @@ A condição crítica de estabilidade é o conjunto carregado mais desfavorável
 
 \subsection{Análise de Valor}
 
-A análise de valor relaciona a contribuição de cada portador às funções de proteção, inspeção, movimentação e reuso. O custo relevante abrange aquisição, manutenção, retorno e consumíveis. A preferência por simplicidade reduz interfaces e tarefas que não acrescentem benefício proporcional. O monitoramento é uma opção separada da M1 base e sua inclusão depende do valor incremental de informação frente a custo, manutenção e interpretação do alerta.
+A análise de valor relaciona a contribuição de cada portador às funções de proteção, inspeção, movimentação e reuso. A tampa-cone A7 reúne centragem, batente e guia de empilhamento. O engate A2 reduz operações na instalação do rolamento, e o painel A6 combina menor massa com reposição por encaixe. O valor esperado dessas mudanças depende de medir montagem, limpeza e vida útil no ciclo real. O custo relevante abrange aquisição, manutenção, retorno e consumíveis. A preferência por simplicidade reduz interfaces e tarefas que não acrescentem benefício proporcional. O monitoramento é uma opção separada da M1 base e sua inclusão depende do valor incremental de informação frente a custo, manutenção e interpretação do alerta.
 
 \subsection{FMEA}
 
-Os modos de falha relevantes para M1 são: movimento relativo da louça; pressão danosa nos contatos; aceleração excessiva transmitida à peça; inspeção obstruída; escape de fragmentos na abertura; fecho solto; tombamento ou rolamento; perda de ajuste; e perda de identidade após troca. Ativação sem dano e dano sem ativação são modos adicionais de monitoramento na M3, caso essa alternativa seja retomada. Esses modos organizam os critérios de segurança e confiabilidade. A priorização de risco requer severidade, exposição e capacidade de detecção coerentes com a configuração física; o catálogo de falhas não representa uma classificação quantitativa de risco.
+Os modos de falha relevantes para M1 são: movimento relativo da louça; pressão danosa nos contatos; aceleração excessiva transmitida à peça; inspeção obstruída; escape de fragmentos na abertura; fecho solto; tombamento ou rolamento; perda de ajuste; e perda de identidade após troca. Ativação sem dano e dano sem ativação são modos adicionais de monitoramento na M3, caso essa alternativa seja retomada. Na C2-O, as prioridades qualitativas incluem fresta ou desprendimento na junta I8, encaixe incompleto do bogie I5, perda de rigidez nas travas A1 e sapatas A4, montagem incorreta dos cartuchos em I6 e perda de transparência no painel A6. Detectar cada modo por inspeção, testemunho, gabarito ou ensaio correspondente. Esses modos organizam os critérios de segurança e confiabilidade. A priorização de risco requer severidade, exposição e capacidade de detecção coerentes com a configuração física; o catálogo de falhas não representa uma classificação quantitativa de risco.
 
 \subsection{Análise de Viabilidade}
 
@@ -211,4 +150,4 @@ Uma aquisição de R\$\,300 em vinte ciclos consome integralmente R\$\,15/ciclo 
 
 O modelo de referência combina produção própria e montagem sob pedido, com componentes padronizados e configuração compatível com o mix contratado. A condição retornável associa a venda ou disponibilização do dispositivo à identificação da unidade, à conservação e ao retorno entre entregas. Propriedade, responsabilidade por perdas e remuneração do serviço de manutenção compõem o contrato comercial e afetam o custo por ciclo.
 
-\noindent\textbf{Recomendação.} A solução funcional recomendada é a proteção direta da M1. Sua proposta de valor reúne imobilização, conferência e retirada segura em um conjunto retornável. Os critérios decisivos de adoção são contato sem dano, área crítica visível, contenção contínua, esforço compatível com o canteiro e custo completo inferior ao benefício econômico e operacional contratado.
+\noindent\textbf{Recomendação.} A configuração recomendada para prototipagem é a C2-O, que realiza a proteção direta da M1. Sua proposta de valor reúne imobilização, conferência e retirada segura em um conjunto retornável. Os critérios decisivos de adoção são contato sem dano, área crítica visível, contenção contínua, esforço compatível com o canteiro e custo completo inferior ao benefício econômico e operacional contratado.

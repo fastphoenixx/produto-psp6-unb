@@ -1,0 +1,23 @@
+\begin{tikzpicture}[
+  x=1cm,y=1cm,>=Latex,font=\footnotesize,
+  corpo/.style={draw=cinzaescuro,fill=cinzaclaro},
+  cota/.style={<->,thin,draw=cinzamedio},
+  centro de massa/.style={circle,fill=cinzaescuro,inner sep=1.8pt}
+]
+  \begin{scope}
+    \node[font=\small\bfseries] at (2.3,2.8) {Apoio sem extensão};
+    \draw[corpo] (0.8,0.6) rectangle (3.8,2.3);
+    \draw[very thick] (0.8,0.6)--(3.8,0.6);
+    \node[centro de massa,label=right:{$h=338$\,mm}] (centro) at (2.3,1.65) {};
+    \draw[densely dashed] (centro)--(3.8,0.6);
+    \draw[cota] (0.8,0.27)--node[below] {500\,mm, 36,5°} (3.8,0.27);
+  \end{scope}
+  \begin{scope}[xshift=7.1cm]
+    \node[font=\small\bfseries] at (2.3,2.8) {Apoio com sapatas A4};
+    \draw[corpo] (0.8,0.6) rectangle (3.8,2.3);
+    \draw[very thick] (0.2,0.6)--(4.4,0.6);
+    \node[centro de massa,label=right:{$h=338$\,mm}] (centro) at (2.3,1.65) {};
+    \draw[densely dashed] (centro)--(4.4,0.6);
+    \draw[cota] (0.2,0.27)--node[below] {700\,mm, 46,0°} (4.4,0.27);
+  \end{scope}
+\end{tikzpicture}
