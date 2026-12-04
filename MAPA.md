@@ -16,7 +16,7 @@ Dispositivo retornável de proteção de louças sanitárias no trecho distribui
 6. Concepção: C2, quadro rígido telescópico com painéis transparentes e rolamento removível.
 7. Segunda Pugh: com C1 de referência, 0/+9/+4; com C2 de referência, −9/0/−4. C3 fica como contingência, especialmente dependente das verificações de inspeção e retenção.
 8. Otimização: C2-O mantém a arquitetura da C2 e incorpora seleção de materiais, oito alterações DfX e lista preliminar de 26 itens.
-9. Prontidão declarada: TRL 2, cinco protótipos planejados e lote piloto proposto.
+9. Prontidão declarada: TRL 2, maquete 1:4 registrada no pitch, ensaios críticos e lote piloto propostos.
 
 ## Fonte por assunto
 

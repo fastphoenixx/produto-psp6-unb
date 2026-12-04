@@ -10,7 +10,9 @@ A [planilha operacional](Planilha_PSP6_Grupo2_Loucas.xlsx) consolida o projeto a
 | Lista de Materiais | 26 itens, com quantidades, processo e origem de fornecimento | Otimização identificada como 30/11 |
 | Viabilidade Técnica | 23 metas vinculadas ao informacional, estimativas, divergências e verificações pendentes | Base da planilha e Otimização identificada como 30/11 |
 | Análise de Valor | Contribuição dos seis módulos, custos e verificações que afetam sua avaliação | Concepção e Otimização |
-| Otimização C2-O | DfX A1–A8, materiais, hipóteses, cálculos, cinco protótipos e plano de lote piloto | Otimização identificada como 30/11 |
+| Otimização C2-O | DfX A1–A8, materiais, plano de testes, maquete 1:4, custo por ciclo e cenários de retorno | Otimização de 30/11 e pitch de 02/12 |
+
+O bloco de retorno da aba Otimização C2-O distingue preço comercial, custo piloto e hipótese histórica de aquisição. As taxas iniciais são cenários. A projeção com custos completos requer valores de embalagem, preparo, forro, recondicionamento e retorno, além das taxas de avaria da rota. A planilha sinaliza quando faltam custos ou quando o retorno excede a vida considerada.
 
 RP8 mantém o mínimo de 80% e o alvo de 90%. O arranjo proposto de quatro posições usa toda a área do palete sem folgas e exige confirmação do mix e da geometria. RP14 continua vinculado ao volume carregado por família. O arranjo estendido de 0,195 m³ excede ambos os tetos atuais. RP3 exige força inicial no piso de canteiro. A faixa calculada é de resistência ao rolamento. A avaliação de RP19 depende da inclusão e destinação do forro, e RP20 exige trocar a cuba, além de repor seu consumível.
 

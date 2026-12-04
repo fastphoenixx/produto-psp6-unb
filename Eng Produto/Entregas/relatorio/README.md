@@ -1,6 +1,6 @@
 # Relatório acadêmico em LaTeX
 
-A versão 0.20 consolida o projeto até a concepção otimizada C2-O. O [PDF de entrega](Relatorio_Engenharia_Produto_Loucas.pdf) e main.pdf correspondem à compilação de main.tex.
+A versão 0.21 incorpora o fechamento de PSP6 à concepção otimizada C2-O. O [PDF de entrega](Relatorio_Engenharia_Produto_Loucas.pdf) e main.pdf correspondem à compilação de main.tex.
 
 A estrutura segue o relatório consolidado de 28/09 e a organização da disciplina no projeto: Introdução, Pré-Desenvolvimento, Projeto Informacional, Projeto Conceitual, Consideração Final, Referências e Anexos. O projeto mantém configuração tipográfica, quadros com fontes, diagramas funcionais e anexos técnicos. Os arquivos de edição ficam nas pastas secoes, figuras e quadros.
 
@@ -11,8 +11,9 @@ A estrutura segue o relatório consolidado de 28/09 e a organização da discipl
 | Princípios | Dez casos TRIZ, incluindo T05 corrigido, e três combinações sobre 112 opções morfológicas |
 | Arquitetura | MIM 28 × 12, seis módulos, oito interfaces e C07 transversal |
 | Concepção | C2 selecionada em duas rodadas. C3 condicionada ao teste de inspeção e contenção |
-| Otimização | C2-O, seleção de materiais, oito alterações DfX, lista preliminar de 26 itens e cinco protótipos planejados |
-| Preparação para produção | Lote piloto proposto, parâmetros de inspeção, recondicionamento e custos a medir. TRL 2 |
+| Otimização | C2-O, oito alterações DfX, lista preliminar de 26 itens, análise de valor e FMEA preliminar |
+| Fechamento | Maquete 1:4 registrada no pitch de 02/12, plano de testes em TRL 2 e retorno econômico por rota |
+| Preparação para produção | Lote piloto proposto, parâmetros de inspeção, recondicionamento e custos a medir |
 
 As figuras da C2 vêm da apresentação revisada no commit 2fbb273. O corte e a ilustração volumétrica representam a configuração conceitual. O diagrama vetorial de estabilidade representa a hipótese analítica das sapatas A4. Os Anexos incluem a MIM completa e a lista de materiais. A [planilha operacional](../planilha/Planilha_PSP6_Grupo2_Loucas.xlsx) detalha os 23 estados de verificação, as hipóteses e os cálculos editáveis.
 

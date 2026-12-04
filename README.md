@@ -6,7 +6,7 @@ Repositório acadêmico da Equipe 2 nas disciplinas Engenharia de Produto e Proj
 
 O projeto desenvolve um dispositivo retornável para proteger louças sanitárias no transporte, descarga e movimentação até a instalação. A estrutura funcional selecionada é M1: proteção direta da peça após preparo no distribuidor, com 21 funções elementares e sete complementares.
 
-As entregas posteriores geraram 112 princípios, trataram dez casos TRIZ, definiram seis módulos e oito interfaces e selecionaram a concepção **C2: quadro rígido telescópico, painéis transparentes e rolamento removível**. A otimização desenvolveu a **C2-O**, com oito alterações DfX e 26 itens na lista preliminar. A C3 permanece como contingência até as verificações de inspeção e retenção. A C2-O está em TRL 2, com cinco protótipos planejados.
+As entregas posteriores geraram 112 princípios, trataram dez casos TRIZ, definiram seis módulos e oito interfaces e selecionaram a concepção **C2: quadro rígido telescópico, painéis transparentes e rolamento removível**. A otimização desenvolveu a **C2-O**, com oito alterações DfX e 26 itens na lista preliminar. A C3 permanece como contingência até as verificações de inspeção e retenção. O pitch registra uma maquete 1:4 da C2-O, em TRL 2.
 
 **Comece pelo [acervo atual da equipe](Eng%20Produto/Entregas/acervo-equipe/README.md)**: reúne as entregas encontradas no Teams, incluindo os princípios corrigidos, os módulos e a concepção, além dos editáveis do Drive. O manifesto registra os originais e as datas reais de envio; rótulos de nomes não foram tratados como prova de data.
 
@@ -23,7 +23,7 @@ As entregas posteriores geraram 112 princípios, trataram dez casos TRIZ, defini
 
 ## Versões e fontes
 
-Os documentos de etapa no acervo registram a origem das decisões. A planilha e o relatório integrado incorporam a correção de RP15 na TRIZ, a MIM, a segunda Pugh e a otimização de 30/11. Os recortes anteriores constam no acervo e no histórico do Git.
+Os documentos de etapa no acervo registram a origem das decisões. A planilha e o relatório integrado chegam ao fechamento de 02/12 e detalham a relação entre avarias evitadas, custo por ciclo e retorno do distribuidor. Os recortes anteriores constam no acervo e no histórico do Git.
 
 ## Privacidade e direitos autorais
 

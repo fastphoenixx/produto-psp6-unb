@@ -116,11 +116,29 @@ A condição crítica de estabilidade é o conjunto carregado mais desfavorável
 
 \subsection{Análise de Valor}
 
-A análise de valor relaciona a contribuição de cada portador às funções de proteção, inspeção, movimentação e reuso. A tampa-cone A7 reúne centragem, batente e guia de empilhamento. O engate A2 reduz operações na instalação do rolamento, e o painel A6 combina menor massa com reposição por encaixe. O valor esperado dessas mudanças depende de medir montagem, limpeza e vida útil no ciclo real. O custo relevante abrange aquisição, manutenção, retorno e consumíveis. A preferência por simplicidade reduz interfaces e tarefas que não acrescentem benefício proporcional. O monitoramento é uma opção separada da M1 base e sua inclusão depende do valor incremental de informação frente a custo, manutenção e interpretação do alerta.
+O valor de uso vem do desempenho das funções, o valor de custo dos recursos para realizá-las e o valor de troca da negociação comercial \citep{aulaanalisevalor}. A equipe usa Mudge e QFD para priorizar as funções e preservar os requisitos de segurança, e usa a lista de materiais e o processo de montagem para investigar seu custo. Amortecer e imobilizar sustentam a proteção direta escolhida na primeira Pugh. Conferir com a barreira fechada e reter fragmentos sustentam a escolha da C2 e precisam ser verificadas juntas. A aba Análise de Valor registra as funções, alterações, riscos e verificações dos seis módulos.
+
+A equipe adotou a tampa-cone A7 para reunir centragem, batente e guia de empilhamento em um portador. O ganho de montagem depende de a geometria cumprir as três funções no conjunto carregado. O engate assimétrico A2 reduz as operações previstas de instalação dos bogies e orienta o encaixe. O P5 deve confirmar essa vantagem no piso de canteiro e verificar o assentamento sob carga. Para o painel A6, a redução de 3 para 2\,mm poupa cerca de 2,1\,kg na estimativa e o encaixe facilita a reposição. A equipe mantém 3\,mm como alternativa se a chapa de 2\,mm perder integridade ou contenção no P2. O monitoramento segue como opção. Sua utilidade depende da relação entre a informação obtida, o esforço de interpretar o alerta e seu custo no ciclo.
+
+A comparação de alternativas deve atribuir aos portadores os custos de material, processo, montagem e serviço. Em portadores multifuncionais, como A7, a atribuição deve repartir o custo entre funções com um critério explícito e preservar o total do componente. Os pesos do QFD orientam a importância relativa, e as cotações e medições de tempo completam a comparação de custo. Até lá, a análise sustenta escolhas qualitativas e define onde medir antes de reduzir custos \citep{aulaanalisevalor,equipeotimizacao2026}.
 
 \subsection{FMEA}
 
-Os modos de falha relevantes para M1 são: movimento relativo da louça; pressão danosa nos contatos; aceleração excessiva transmitida à peça; inspeção obstruída; escape de fragmentos na abertura; fecho solto; tombamento ou rolamento; perda de ajuste; e perda de identidade após troca. Ativação sem dano e dano sem ativação são modos adicionais de monitoramento na M3, caso essa alternativa seja retomada. Na C2-O, as prioridades qualitativas incluem fresta ou desprendimento na junta I8, encaixe incompleto do bogie I5, perda de rigidez nas travas A1 e sapatas A4, montagem incorreta dos cartuchos em I6 e perda de transparência no painel A6. Detectar cada modo por inspeção, testemunho, gabarito ou ensaio correspondente. Esses modos organizam os critérios de segurança e confiabilidade. A priorização de risco requer severidade, exposição e capacidade de detecção coerentes com a configuração física; o catálogo de falhas não representa uma classificação quantitativa de risco.
+A análise de modos de falha e seus efeitos (FMEA) parte da função, identifica o modo, o efeito e a causa potencial e orienta controle e ação \citep{aulafmea}. A Tabela~\ref{tab:fmea-c2o} prioriza qualitativamente as falhas que podem causar exposição a fragmentos, perda de apoio ou avaria da louça. A equipe deve registrar severidade, ocorrência e detecção na revisão da FMEA, com critérios e evidências dos ensaios. Gabaritos e testemunhos entram como controles previstos. A validação de sua capacidade de detecção faz parte dos testes.
+
+\begin{table}[H]
+\caption{FMEA preliminar das funções críticas da C2-O}
+\label{tab:fmea-c2o}\centering\footnotesize
+\begin{tabularx}{\textwidth}{L{2cm}YYY}
+\toprule\textbf{Função}&\textbf{Modo e efeito}&\textbf{Causa potencial}&\textbf{Controle previsto e ação}\\\midrule
+Reter fragmentos & Fresta na I8 permite a saída de cacos. & Junta com folga ou parede que se desprende sob impacto. & Conferir o encaixe com gabarito. Medir a retenção no P2 e rever a junta se ficar abaixo de 90\%.\\
+Conferir fechada & Painel A6 perde transparência e dificulta detectar o dano. & Riscos e desgaste após limpeza e manuseio. & Medir a área crítica visível no P2 e após ciclos de uso. Rever o painel se ficar abaixo de 60\%.\\
+Mover com apoio & Bogie parcialmente encaixado na I5 pode se soltar. & Inserção incompleta apesar da guia assimétrica. & Verificar o assentamento no P5 carregado. Rever engate ou indicação se a montagem incompleta passar pela inspeção.\\
+Manter estabilidade & Travamento ou apoio incompleto pode levar a tombamento. & Folga em A1 ou sapata A4 sem extensão total. & Inspecionar travas e extensão. Testar ambos os eixos com carga crítica e exigir 40° ou mais na condição apoiada.\\
+Amortecer & Cartucho montado incorretamente em I6 transmite impacto excessivo. & Indexação incorreta ou dureza inadequada do EPDM. & Conferir posição e dureza. Medir no P3 o pico na louça (até 35\,g) e a repetibilidade após troca.\\
+\bottomrule\end{tabularx}
+\fonte{Elaboração da equipe com base nos requisitos, interfaces e verificações da C2-O.}
+\end{table}
 
 \subsection{Análise de Viabilidade}
 
@@ -142,12 +160,44 @@ A análise por cenários considera custo de reposição de R\$\,500 e reentrega 
 \fonte{Cálculo de cenário: embalagem de R\$\,15 e perda de R\$\,620 por ocorrência. Não representa frequência observada ou cotação de uma concepção.}
 \end{table}
 
-Cada ponto percentual de avaria evitada equivale a R\$\,6,20 por entrega nesses parâmetros. Se o dispositivo custar R\$\,15 por ciclo e o custo atribuível da embalagem permanecer igual, a redução necessária é de pelo menos $100\times15/620=2{,}42$ pontos percentuais, antes de preparo e demais acréscimos. No cenário de 2\%, eliminar todas as avarias evitaria R\$\,12,40, valor R\$\,2,60 inferior a esse custo do dispositivo. O benefício pode incluir prazo e segurança, mas a justificativa financeira não deve contabilizá-los como receita sem critério de valoração.
+Cada ponto percentual de avaria evitada equivale a R\$\,6,20 por entrega ou R\$\,620 a cada 100 entregas nesses parâmetros. Se o dispositivo custar R\$\,15 por ciclo e o custo atribuível da embalagem permanecer igual, a redução necessária é de pelo menos $100\times15/620=2{,}42$ pontos percentuais, antes de preparo e demais acréscimos. No cenário de 2\%, eliminar todas as avarias evitaria R\$\,12,40 por entrega, abaixo do custo do dispositivo nesse exemplo. Prazo e segurança integram a avaliação operacional. Sua conversão em economia depende de evidência e critério de valoração.
 
-Uma aquisição de R\$\,300 em vinte ciclos consome integralmente R\$\,15/ciclo apenas em amortização. Para respeitar o teto com manutenção, retorno e consumíveis, o preço de aquisição, a vida ou a estrutura de custos precisam oferecer margem adicional. No caso M1, a comparação é expressa por $\Delta C=C_{\mathrm{disp}}+C_{\mathrm{prep}}+C_{\mathrm{emb,1}}-C_{\mathrm{emb,0}}+620(p_1-p_0)$. O dispositivo é economicamente favorável quando $\Delta C<0$, sob as mesmas parcelas e unidade de entrega.
+Uma aquisição de R\$\,300 em 20 ciclos consome o teto provisório de R\$\,15/ciclo do RP23 apenas em amortização. Essa hipótese de projeto expõe a necessidade de ganhar vida útil, reduzir o preço ou revisar a estrutura de custos. Para a decisão de compra, sejam $A$ a aquisição, $N$ os ciclos úteis, $p_0$ e $p_1$ as taxas de avaria antes e depois e $L$ a perda líquida por ocorrência. O benefício líquido operacional por ciclo, antes da aquisição, é
+\[
+g=(p_0-p_1)L+(C_{\mathrm{emb,0}}-C_{\mathrm{emb,1}})-C_{\mathrm{prep}}-C_{\mathrm{op}}.
+\]
+$C_{\mathrm{op}}$ reúne os custos recorrentes do dispositivo, incluindo retorno, manutenção, recondicionamento e forro. A variação no custo completo por entrega é $\Delta C=A/N-g$. Para $g>0$, o prazo de retorno em ciclos é $\lceil A/g\rceil$ e o ROI simples no horizonte é $(Ng-A)/A$. O ponto de equilíbrio exige um prazo dentro da vida útil. A economia positiva exige $Ng>A$. O RP23 também exige verificar $A/N+C_{\mathrm{op}}$ contra o teto de custo do dispositivo.
+
+\subsubsection{Preço do pitch e retorno por rota}
+
+O pitch apresenta R\$\,5.000 como preço comercial estimado. Ao dividir esse valor pelos preços de varejo de dois kits, R\$\,1.979,52 e R\$\,575,90, e arredondar para cima, obtêm-se 3 e 9 quebras evitadas, respectivamente. A conta comunica a ordem de grandeza em valor de varejo. A aplicação à rota exige o custo líquido de reposição e reentrega dos modelos compatíveis, já descontados créditos ou ressarcimentos. Com a premissa do relatório de R\$\,620 por ocorrência, seriam necessárias pelo menos nove avarias evitadas antes dos demais custos. A Tabela~\ref{tab:retorno-c2o} estima quantas entregas seriam necessárias para acumular a economia \citep{equipepitch2026}.
+
+\begin{table}[H]
+\caption{Retorno ilustrativo sobre o preço comercial proposto de R\$\,5.000}
+\label{tab:retorno-c2o}\centering\footnotesize
+\begin{tabularx}{\textwidth}{L{3.1cm}YYY}
+\toprule\textbf{Avaria antes e depois}&\textbf{Economia bruta (R\$/ciclo)}&\textbf{Economia bruta em 20 ciclos (R\$)}&\textbf{Ciclos para recuperar o preço}\\\midrule
+2\% para 1\%&6,20&124,00&807\\
+2\% para 0\%&12,40&248,00&404\\
+5\% para 2\%&18,60&372,00&269\\
+\bottomrule\end{tabularx}
+\fonte{Cálculo da equipe com uma louça por ciclo, taxas hipotéticas e R\$\,620 por evento. Considera o benefício de evitar avaria antes dos demais custos ou economias.}
+\end{table}
+
+Com 20 ciclos, o preço do pitch gera R\$\,250 por ciclo de aquisição, acima do RP23 antes de operar. A compra a esse preço exige uma combinação diferente de vida, incidência, custo por avaria ou outras economias demonstráveis. A equipe propõe priorizar rotas com mais avarias ou maior custo de reposição e logística, medir a economia por ciclo e usar o resultado para avaliar preço e modalidade de fornecimento.
+
+\subsubsection{Evidência de avaria e reserva de compra}
+
+O levantamento de campo sustenta a existência da dor no fluxo estudado. Para a frequência de avaria, a documentação disponível sustenta cenários, sem uma média representativa da rota distribuidor--obra. O caso publicado pela Pregis relata redução de 14\% para 4\% após mudar a embalagem de bacias em uma operação americana de entrega direta ao consumidor. A evidência motiva investigar a embalagem e o manuseio, e sua aplicação depende do recorte, do mix e da solução adotada \citep{pregis2020}.
+
+A composição SINAPI 86888 no orçamento público consultado usa uma bacia por unidade instalada, sem reserva explícita no coeficiente \citep{sinapicge2026}. Na obra parceira, a reserva deve ser apurada pela diferença entre a quantidade comprada e a quantidade prevista para instalar, dividida pela quantidade prevista. O benefício atribuível à C2-O depende da parte dessa reserva consumida por avarias evitáveis no trecho estudado. O mesmo evento entra uma vez no cálculo, conforme quem pagou pela reposição, e o saldo de estoque fica separado.
+
+No piloto, a equipe deve comparar entregas representativas agrupadas por rota, modelo de louça e condição de manuseio. Registrar condição na expedição e no recebimento, avaria com necessidade de reposição, custo líquido do evento, destino da reserva, ciclos efetivamente completados por unidade e custo da logística reversa. A taxa usa peças avariadas entre as expedidas íntegras, sob o mesmo critério de inspeção nas duas condições. As cinco unidades propostas permitem testar a execução da coleta. A comparação de taxas deve considerar a exposição e a quantidade de eventos observados, especialmente em rotas com avaria pouco frequente.
 
 \subsection{Modelo de Negócio}
 
 O modelo de referência combina produção própria e montagem sob pedido, com componentes padronizados e configuração compatível com o mix contratado. A condição retornável associa a venda ou disponibilização do dispositivo à identificação da unidade, à conservação e ao retorno entre entregas. Propriedade, responsabilidade por perdas e remuneração do serviço de manutenção compõem o contrato comercial e afetam o custo por ciclo.
+
+O pitch estima R\$\,3.000 de fabricação por unidade do lote de cinco, sujeito a cotação. A equipe estimou R\$\,132,3 mil de despesas para chegar ao piloto, acrescidos de reserva técnica de 10\% sobre esse subtotal, totalizando R\$\,145,53 mil. O rodapé do pitch apresenta R\$\,150 mil como ordem de grandeza da captação. O orçamento de desenvolvimento e piloto e o retorno da compra pelo distribuidor têm unidades de análise distintas \citep{equipepitch2026}.
 
 \noindent\textbf{Recomendação.} A configuração recomendada para prototipagem é a C2-O, que realiza a proteção direta da M1. Sua proposta de valor reúne imobilização, conferência e retirada segura em um conjunto retornável. Os critérios decisivos de adoção são contato sem dano, área crítica visível, contenção contínua, esforço compatível com o canteiro e custo completo inferior ao benefício econômico e operacional contratado.
